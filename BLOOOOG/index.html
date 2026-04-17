@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية رونق لتعلم الإنجليزية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="welcomePage" class="welcome-overlay">
+    <div class="welcome-content">
+        <div class="logo-circle">
+            <i class="fas fa-graduation-cap"></i>
+        </div>
+        <h1>أكاديمية رونق</h1>
+        <p>من الصفر حتى الاحتراف.. استكشف عالم اللغة الإنجليزية برؤية مختلفة.</p>
+        <div class="welcome-features">
+            <span><i class="fas fa-volume-up"></i> نطق صوتي</span>
+            <span><i class="fas fa-star"></i> 6 مستويات</span>
+            <span><i class="fas fa-crown"></i> نصائح ذهبية</span>
+        </div>
+        <button class="enter-btn" onclick="enterBlog()">
+            ابدئي رحلة التعلم <i class="fas fa-rocket"></i>
+        </button>
+    </div>
+</div>
+
+<header class="blog-header">
+    <div class="container">
+        <button class="back-to-welcome" onclick="showWelcome()">
+            <i class="fas fa-home"></i> العودة للمقدمة
+        </button>
+        <h1><i class="fas fa-feather-alt"></i> مدونة رونق التعليمية</h1>
+        <p>مساحتكِ الراقية لإتقان اللغة الإنجليزية</p>
+    </div>
+</header>
+
+<div class="container main-layout">
+    <main class="content-area">
+        
+        <article class="blog-post" id="level1">
+            <div class="post-meta">
+                <span><i class="far fa-calendar-alt"></i> 17 أبريل 2026</span> | 
+                <span><i class="far fa-user"></i> بواسطة رونق</span> | 
+                <span style="color:#2ecc71">A1</span>
+            </div>
+            <h2 class="post-title">1. الانطلاقة: كلمات المنزل والحياة</h2>
+            <div class="post-content">
+                <p>اضغط لسماع النطق:</p>
+                <table class="vocab-table">
+                    <tr onclick="speak('Living room')"><td>Living room <i class="fas fa-volume-up"></i></td><td>غرفة المعيشة</td></tr>
+                    <tr onclick="speak('Kitchen')"><td>Kitchen <i class="fas fa-volume-up"></i></td><td>المطبخ</td></tr>
+                </table>
+            </div>
+            <div class="share-section"></div>
+        </article>
+
+        <article class="blog-post" id="level2">
+            <div class="post-meta">
+                <span><i class="far fa-calendar-alt"></i> 18 أبريل 2026</span> | 
+                <span><i class="far fa-user"></i> بواسطة رونق</span> | 
+                <span style="color:#3498db">A2</span>
+            </div>
+            <h2 class="post-title">2. التحدث في المطار والمواقف</h2>
+            <div class="post-content">
+                <ul class="blog-list">
+                    <li onclick="speak('Passport control')"><b>Passport control:</b> مكتب الجوازات <i class="fas fa-volume-up"></i></li>
+                    <li onclick="speak('Boarding pass')"><b>Boarding pass:</b> تذكرة الصعود <i class="fas fa-volume-up"></i></li>
+                </ul>
+            </div>
+            <div class="share-section"></div>
+        </article>
+
+        <article class="blog-post" id="level3">
+            <div class="post-meta">
+                <span><i class="far fa-calendar-alt"></i> 19 أبريل 2026</span> | 
+                <span><i class="far fa-user"></i> بواسطة رونق</span> | 
+                <span style="color:#9b59b6">B1</span>
+            </div>
+            <h2 class="post-title">3. لغة الاجتماعات والاحتراف المهني</h2>
+            <div class="post-content">
+                <table class="vocab-table">
+                    <tr onclick="speak('Deadline')"><td>Deadline <i class="fas fa-volume-up"></i></td><td>الموعد النهائي</td></tr>
+                    <tr onclick="speak('Promotion')"><td>Promotion <i class="fas fa-volume-up"></i></td><td>ترقية</td></tr>
+                </table>
+            </div>
+            <div class="share-section"></div>
+        </article>
+
+        <article class="blog-post" id="level4">
+            <div class="post-meta">
+                <span><i class="far fa-calendar-alt"></i> 20 أبريل 2026</span> | 
+                <span><i class="far fa-user"></i> بواسطة رونق</span> | 
+                <span style="color:#f1c40f">B2</span>
+            </div>
+            <h2 class="post-title">4. نمط الحياة الصحي والرياضة</h2>
+            <div class="post-content">
+                <p onclick="speak('Metabolism')"><b>Metabolism:</b> عملية الأيض <i class="fas fa-volume-up"></i></p>
+                <div class="quote-box">"A healthy mind lives in a healthy body."</div>
+            </div>
+            <div class="share-section"></div>
+        </article>
+
+        <article class="blog-post" id="level5">
+            <div class="post-meta">
+                <span><i class="far fa-calendar-alt"></i> 21 أبريل 2026</span> | 
+                <span><i class="far fa-user"></i> بواسطة رونق</span> | 
+                <span style="color:#e67e22">C1</span>
+            </div>
+            <h2 class="post-title">5. الذكاء الاصطناعي والمستقبل الرقمي</h2>
+            <div class="post-content">
+                <div class="grammar-highlight">
+                    <p onclick="speak('Automation')"><b>Automation:</b> الأتمتة <i class="fas fa-volume-up"></i></p>
+                    <p onclick="speak('Innovation')"><b>Innovation:</b> الابتكار <i class="fas fa-volume-up"></i></p>
+                </div>
+            </div>
+            <div class="share-section"></div>
+        </article>
+
+        <article class="blog-post" id="level6">
+            <div class="post-meta">
+                <span><i class="far fa-calendar-alt"></i> 22 أبريل 2026</span> | 
+                <span><i class="far fa-user"></i> بواسطة رونق</span> | 
+                <span style="color:#e74c3c">C2</span>
+            </div>
+            <h2 class="post-title">6. قمة الهرم: نقد الأدب والفلسفة</h2>
+            <div class="post-content">
+                <p onclick="speak('Perspective')"><b>Perspective:</b> منظور فكري عميق <i class="fas fa-volume-up"></i></p>
+            </div>
+            <div class="share-section"></div>
+        </article>
+
+        <article class="blog-post featured-tips" id="final-tips">
+            <div class="post-meta">
+                <span><i class="far fa-star"></i> نصيحة ذهبية</span> | 
+                <span><i class="far fa-user"></i> بواسطة رونق</span>
+            </div>
+            <h2 class="post-title" style="color: #f1c40f;">خارطة الطريق لطلاقة اللسان</h2>
+            <div class="post-content">
+                <div class="advice-card">
+                    <h4>1. الاستمرارية <i class="fas fa-sync"></i></h4>
+                    <p>15 دقيقة يومياً أفضل من 10 ساعات أسبوعياً.</p>
+                </div>
+                <div class="advice-card">
+                    <h4>2. تقنية التظليل <i class="fas fa-copy"></i></h4>
+                    <p>كرر خلف المتحدثين الأصليين بنفس السرعة والنبرة.</p>
+                </div>
+                <div class="advice-card">
+                    <h4>3. التفكير بالإنجليزية <i class="fas fa-brain"></i></h4>
+                    <p>حاول تسمية الأشياء حولكِ بعقلكِ بالإنجليزية دائماً.</p>
+                </div>
+            </div>
+            <div class="share-section"></div>
+        </article>
+    </main>
+
+    <aside class="sidebar">
+        <div class="sidebar-box">
+            <h3><i class="fas fa-search"></i> بحث ذكي</h3>
+            <input type="text" id="blogSearch" placeholder="ابحث عن موضوع...">
+        </div>
+        <div class="sidebar-box sticky-sidebar">
+            <h3>فهرس المستويات</h3>
+            <ul>
+                <li><a href="#level1" style="color:#2ecc71">A1 الأساسيات</a></li>
+                <li><a href="#level2" style="color:#3498db">A2 السفر</a></li>
+                <li><a href="#level3" style="color:#9b59b6">B1 العمل</a></li>
+                <li><a href="#level4" style="color:#f1c40f">B2 الصحة</a></li>
+                <li><a href="#level5" style="color:#e67e22">C1 التقنية</a></li>
+                <li><a href="#level6" style="color:#e74c3c">C2 الأدب</a></li>
+                <li><a href="#final-tips" style="color:#f1c40f; font-weight:bold;">★ نصائح الطلاقة</a></li>
+            </ul>
+        </div>
+    </aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
